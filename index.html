@@ -678,7 +678,46 @@ section.v3{background:transparent!important;margin:0!important}
 .two-kinds .kind-eg{font-size:13px;color:var(--faint3)!important;margin:0 0 10px!important}
 .two-kinds .kind-out{color:var(--soft3)!important;margin-bottom:0!important}
 @media (max-width:560px){.two-kinds{grid-template-columns:1fr;gap:20px}}
-</style></head><body><div id="intro" aria-hidden="true"><div class="in-stage"><div class="in-bubble">你好，我是余欣然 ✦</div><div class="in-me"></div></div><span class="in-skip">点击任意处跳过</span></div><a class="skip" href="#done">跳转至作品</a><nav aria-label="主导航"><div class="wrap"><a class="brand" href="#top">余欣然 · 作品集</a><div class="links"><a href="#now">现在</a><a href="#cv">经历</a><a href="#done">做过的事</a><a href="#contact">联系</a></div></div></nav><main id="top"><header class="hero wrap" id="hero"><div class="hero-grid"><div class="hero-copy"><h1>我在陌陌的社群里和用户打过交道，<br class="h1br">在豆瓣写过点赞 7,000+ 的剧评，<br class="h1br">刚读完传播与媒体研究硕士。</h1><p class="hero-sub">我是余欣然。本科学戏剧影视文学，曾在台湾交换。2021 年在陌陌「哇偶」实习：零预算找第一批声音 KOL，平时守着七八个粉丝群。后来去莫纳什大学读研，开始用评论数据和访谈去看用户到底在想什么。</p><p class="hero-note">正在国内找内容运营、用户运营、品牌营销方向的全职工作。<a href="#now">联系方式在这里 ↓</a></p></div><div class="hero-scene" id="scene"><div class="sc-head"><span class="sc-title">想先看哪部分？点一下</span><div class="sc-tabs" role="group" aria-label="选择想看的部分"><button type="button" data-t="momo" aria-pressed="false">陌陌实习</button><button type="button" data-t="write" aria-pressed="false">内容写作</button><button type="button" data-t="research" aria-pressed="false">用户研究</button></div></div><div class="sc-stage" id="scStage" data-mode="choice" data-n="3"><svg class="sc-lines" id="scLines" aria-hidden="true"></svg><div class="sc-me" id="scMe" aria-hidden="true"></div></div><div class="sc-detail" id="scDetail" aria-live="polite"><b></b><p></p><a href="#momo" hidden>看完整内容 ↓</a></div></div></div></header><span id="about"></span><section class="v3 v3-now" id="now"><div class="v3-wrap"><h2 class="v3-h">现在</h2><p class="v3-date">更新于 2026 年 11 月</p><ul class="v3-now-list">
+
+/* 2026-11: requested content and responsive research refinements */
+.in-chip[data-track="momo"]{background:#23201c!important;color:#fff!important}
+.in-chip[data-track="write"]{background:#a34e48!important;color:#fff!important}
+.in-chip[data-track="research"]{background:#3c596b!important;color:#fff!important}
+#hero .hero-phrase{font-style:normal;white-space:nowrap}
+#hero .hero-sub{line-break:strict;word-break:normal;text-wrap:pretty}
+.scatter .sc-scroll{overflow:visible}.scatter svg{min-width:0!important}
+.scatter .dp-tick{font-size:12px;fill:var(--soft3)}
+.dp-id{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.topic-data{list-style:none;padding:0;margin:0 0 18px;font-size:14px}
+.topic-data li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--rule3)}
+.topic-id{color:var(--soft3);font-variant-numeric:tabular-nums}.topic-data b{font-weight:500}
+.topic-data small{display:block;font-size:12px;color:var(--soft3)}
+.topic-values{display:flex;gap:20px;align-items:center;font-variant-numeric:tabular-nums;white-space:nowrap}.topic-values strong{font-weight:600;min-width:68px;text-align:right}
+.topic-values strong small{font-weight:400;font-size:11px}
+.interview-method{font-size:14px;color:var(--soft3)!important;line-height:1.8!important}
+.interview-matrix{border-top:2px solid var(--ink3);margin:10px 0 20px}
+.im-head,.im-row{display:grid;grid-template-columns:80px repeat(3,minmax(0,1fr));gap:16px;border-bottom:1px solid var(--rule3);padding:15px 0}
+.im-head>b{font:600 21px/1.5 var(--serif)}.im-head small{display:block;color:var(--accent);font:500 14px/1.8 var(--sans3)}
+.im-head>span,.im-row>span{color:var(--soft3);font-size:13px}
+.im-row p{margin:0!important;font-size:14px;line-height:1.8!important}
+.im-finding{border-bottom:2px solid var(--ink3)}
+.interview-takeaway{padding-left:16px;border-left:2px solid var(--accent);margin-top:10px!important}
+@media(max-width:560px){
+#hero h1{line-break:strict;text-wrap:pretty}.h1br{display:block!important}
+.scatter .sc-scroll{display:none}.scatter figcaption{margin-bottom:12px}.topic-data li{padding:12px 0}.topic-values{gap:10px;font-size:13px}
+.interview-matrix{border-top:0}.im-head{display:none}.im-row{display:contents}.im-row>span{display:none}
+.im-row p{padding:10px 0;border-bottom:1px solid var(--rule3)}
+.interview-matrix{display:grid;grid-template-columns:1fr;gap:0}
+.im-row p:nth-child(2){order:1}.im-row p:nth-child(3){order:2}.im-row p:nth-child(4){order:3}
+.im-row:first-of-type p:before{display:block;font:600 21px/1.6 var(--serif)}
+.im-row p:before{display:block;color:var(--soft3);font-size:12px;margin-bottom:3px}
+.im-row:nth-child(2) p:nth-child(2):before{content:"P01 · 主动重置 / 遇到什么";color:var(--accent);font-size:16px}
+.im-row:nth-child(2) p:nth-child(3):before{content:"P02 · 不安但继续 / 遇到什么";color:var(--accent);font-size:16px}
+.im-row:nth-child(2) p:nth-child(4):before{content:"P03 · 有意不干预 / 遇到什么";color:var(--accent);font-size:16px}
+.im-row:nth-child(3) p:before{content:"采取的行动"}.im-row:nth-child(4) p:before{content:"我看到的差异"}
+.im-finding p{border-bottom:2px solid var(--ink3);margin-bottom:16px!important}
+}
+</style></head><body><div id="intro" aria-hidden="true"><div class="in-stage"><div class="in-bubble">你好，我是余欣然 ✦</div><div class="in-me"></div></div><span class="in-skip">点击任意处跳过</span></div><a class="skip" href="#done">跳转至作品</a><nav aria-label="主导航"><div class="wrap"><a class="brand" href="#top">余欣然 · 作品集</a><div class="links"><a href="#now">现在</a><a href="#cv">经历</a><a href="#done">做过的事</a><a href="#contact">联系</a></div></div></nav><main id="top"><header class="hero wrap" id="hero"><div class="hero-grid"><div class="hero-copy"><h1>我做过社群运营，<br class="h1br">写过一条获赞 7,000+ 的剧评，<br class="h1br">刚读完传播与媒体研究<i class="hero-phrase">硕士课程。</i></h1><p class="hero-sub">我是余欣然。本科学戏剧影视文学，去台湾交换过。2021 年在陌陌创新业务部实习：零预算寻找第一批声音 KOL，日常负责七八个用户群。后来去莫纳什大学读研，开始用评论数据和访谈去了解用户到底在想什么。</p><p class="hero-note">正在国内找内容运营、用户运营、品牌营销方向的全职工作。<a href="#now">联系方式在这里 ↓</a></p></div><div class="hero-scene" id="scene"><div class="sc-head"><span class="sc-title">想先看哪部分？点一下</span><div class="sc-tabs" role="group" aria-label="选择想看的部分"><button type="button" data-t="momo" aria-pressed="false">陌陌实习</button><button type="button" data-t="write" aria-pressed="false">内容写作</button><button type="button" data-t="research" aria-pressed="false">用户研究</button></div></div><div class="sc-stage" id="scStage" data-mode="choice" data-n="3"><svg class="sc-lines" id="scLines" aria-hidden="true"></svg><div class="sc-me" id="scMe" aria-hidden="true"></div></div><div class="sc-detail" id="scDetail" aria-live="polite"><b></b><p></p><a href="#momo" hidden>看完整内容 ↓</a></div></div></div></header><span id="about"></span><section class="v3 v3-now" id="now"><div class="v3-wrap"><h2 class="v3-h">现在</h2><p class="v3-date">更新于 2026 年 11 月</p><ul class="v3-now-list">
 <li><span>在找</span><p>内容运营、用户运营、品牌营销方向的全职工作。北京、上海、杭州、深圳都可以，随时能到岗。</p></li>
 <li><span>在看</span><p>2026 宝珀·理想国文学奖入围作品。</p></li>
 <li><span>在听</span><p>《西西弗高速》。</p></li>
@@ -696,22 +735,20 @@ section.v3{background:transparent!important;margin:0!important}
 </tbody></table>
 <p class="cv-skills"><b>常用：</b>Claude、ChatGPT、DeepSeek；Excel 交叉统计，基础 SQL；Communalytic 评论分析。</p>
 </div></section>
-<span id="work"></span><span id="lab"></span><span id="process"></span><section class="v3 v3-done" id="done"><div class="v3-wrap"><h2 class="v3-h">做过的事</h2><ol class="v3-list">
+<span id="workflow"></span><span id="work"></span><span id="lab"></span><span id="process"></span><section class="v3 v3-done" id="done"><div class="v3-wrap"><h2 class="v3-h">做过的事</h2><ol class="v3-list">
 <li><a href="#momo"><b>零预算，怎么找到第一批声音 KOL</b><small>陌陌「哇偶」实习。把门槛降到一段短稿、手机录几句。</small><time>2021</time></a></li>
 <li><a href="#community"><b>守着七八个粉丝群</b><small>讲规则、处理争议、把反馈带回团队。</small><time>2021</time></a></li>
 <li><a href="#writing"><b>在豆瓣写剧评和推广文章</b><small>受综艺项目方委托写推广文章；个人剧评单条点赞 7,000+。</small><time>2021–2024</time></a></li>
 <li><a href="#youtube"><b>4,433 条评论里，iPhone 和华为的用户在吵什么</b><time>2026</time></a></li>
-</ol><p class="v3-more">还有：<a href="#interview">三个留学生怎么对付推荐算法</a><a href="#creator">一个博主的人设是怎么立起来的</a><a href="#workflow">数据变差了先查哪一环</a></p></div></section><section class="v3 v3case" id="momo"><div class="v3-wrap">
+</ol><p class="v3-more">还有：<a href="#interview">三个留学生怎么对付推荐算法</a><a href="#creator">一个博主的人设是怎么立起来的</a></p></div></section><section class="v3 v3case" id="momo"><div class="v3-wrap">
 <h2 class="v3-h">陌陌「哇偶」<small>2021.06–09 · 运营实习</small></h2>
 <h3 class="case-t">零预算，怎么找到第一批声音 KOL</h3>
-<p class="case-lead">「哇偶」团队在做一块早期的 AI 语音业务，需要第一批声音 KOL。找人的事交给了我，没有预算。</p>
+<p class="case-lead">2021 年，我在北京陌陌科技创新业务部实习，参与「哇偶」早期 AI 语音业务的声音 KOL 招募，日常负责用户社群。</p>
 <div class="case-steps">
-<div><h4>卡在哪</h4><p>业务没上线、没名气、给不了钱。喜马拉雅、荔枝上的主播，没有理由为一个陌生项目花时间。</p></div>
-<div><h4>我的判断</h4><blockquote>没有预算，就不能让对方先付出成本。</blockquote><p>主播最在意时间和设备。要进录音棚、录一整段，多数人就不回了。</p></div>
-<div><h4>怎么做</h4><p>要求降到最低：<b>一段短稿，手机录几句就行。</b>一个个发消息，一天约 30 人；收到试音后参与筛选，沟通报价和合作意向。</p></div>
+<div><h4>问题</h4><p>团队需要第一批合适的声音创作者，没有招募预算。</p></div>
+<div><h4>我做了什么</h4><p>我把试音门槛降到<b>一段短稿，用手机录几句</b>，再通过喜马拉雅、荔枝等平台逐个私信创作者，一天约联系 30 人。</p></div>
 <div><h4>结果</h4><p>收到一批试音样本，进入后续筛选。</p></div>
-<div><h4>回头看</h4><p>冷启动时，最该降的是对方迈出第一步的成本。</p></div>
-</div>
+</div><p class="case-note">同一段实习，我还负责七八个用户群的日常维护、活动规则解释和争议处理。<a href="#community">接着看社群工作 ↓</a></p>
 </div></section>
 
 <section class="v3 v3case" id="community"><div class="v3-wrap">
@@ -739,58 +776,37 @@ section.v3{background:transparent!important;margin:0!important}
 <section class="v3 v3case" id="youtube"><div class="v3-wrap">
 <h2 class="v3-h">评论数据<small>2026 · 个人研究</small></h2>
 <h3 class="case-t">4,433 条评论里，iPhone 和华为的用户在吵什么</h3>
-<p class="case-lead">科技博主 MKBHD 的两条测评：华为三折叠（2024.10）和 iPhone 17（2025.09）。我抓取了 4,433 条评论和回复，想看两边的观众在关心什么。</p>
+<p class="case-lead">科技博主 MKBHD 的两条测评：华为三折叠（2024.10）和 iPhone 17（2025.09）。我抓取了 4,433 条评论（含回复）：iPhone 17 视频 1,593 条，华为三折叠视频 2,840 条，想看两边的观众在关心什么。</p>
 <div class="case-steps">
 <div><h4>怎么做</h4><p>在 Communalytic 里用 DistilBERT 给评论分正面、中性、负面，再把相近的评论聚成话题（iPhone 62 个，华为 117 个）。第一次聚得太粗，调参重跑；最后在 Excel 里交叉“话题 × 情绪”。</p></div>
 <div><h4>整体情绪</h4>
 <div class="bars">
-<div class="bar-row"><span>iPhone 17<small>已分类 1,588 条</small></span><div class="bar"><i style="width:56.86%" class="p"></i><i style="width:8.69%" class="n"></i><i style="width:34.45%" class="m"></i></div><em>正面 56.86%</em></div>
+<div class="bar-row"><span>iPhone 17<small>已分类 1,588 条</small></span><div class="bar"><i style="width:56.86%" class="p"></i><i style="width:8.69%" class="n"></i><i style="width:34.45%" class="m"></i></div><em>负面 34.45%</em></div>
 <div class="bar-row"><span>华为三折叠<small>已分类 2,820 条</small></span><div class="bar"><i style="width:46.74%" class="p"></i><i style="width:8.90%" class="n"></i><i style="width:44.36%" class="m"></i></div><em>负面 44.36%</em></div>
 <p class="bar-key"><i class="p"></i>正面 <i class="n"></i>中性 <i class="m"></i>负面</p>
 </div>
-<p>iPhone 正面过半；华为正负接近各半。</p></div>
+<p>iPhone：正面 56.86%、中性 8.69%、负面 34.45%；华为：正面 46.74%、中性 8.90%、负面 44.36%。情绪比例按已分类评论计算，与采集总数的口径不同。</p></div>
 <div><h4>话题里的情绪</h4>
-<figure class="dotplot scatter" aria-label="10 个话题的评论条数与负面占比">
-<div class="sc-scroll"><svg viewBox="0 0 560 300" role="img">
-<line x1="50" y1="20" x2="50" y2="260" class="dp-axis"/>
-<line x1="50" y1="260" x2="530" y2="260" class="dp-axis"/>
-<line x1="50" y1="140" x2="530" y2="140" class="dp-mid"/>
-<text x="530" y="134" text-anchor="end" class="dp-tick">负面过半</text>
-<text x="44" y="24" text-anchor="end" class="dp-tick">100%</text><text x="44" y="144" text-anchor="end" class="dp-tick">50%</text><text x="44" y="264" text-anchor="end" class="dp-tick">0</text>
-<text x="50" y="278" text-anchor="middle" class="dp-tick">0</text><text x="200" y="278" text-anchor="middle" class="dp-tick">50</text><text x="350" y="278" text-anchor="middle" class="dp-tick">100</text><text x="500" y="278" text-anchor="middle" class="dp-tick">150</text>
-<text x="530" y="296" text-anchor="end" class="dp-tick">话题下的评论条数 →</text>
-<text x="56" y="12" class="dp-tick">↑ 负面占比</text>
-<circle cx="494" cy="198.4" r="6" class="dp-pos"/><text x="494" y="184" text-anchor="middle" class="dp-l">基础款还是 Pro</text>
-<circle cx="371" cy="190.5" r="6" class="dp-pos"/><text x="380" y="195" class="dp-l">喜欢鲜艳配色</text>
-<circle cx="248" cy="150.9" r="6" class="dp-pos"/><text x="257" y="156" class="dp-l">对 iPhone Air 失望</text>
-<circle cx="137" cy="127.6" r="6" class="dp-pos"/><text x="128" y="125" text-anchor="end" class="dp-l">轻薄算不算创新</text>
-<circle cx="131" cy="144.4" r="6" class="dp-pos"/><text x="131" y="164" text-anchor="middle" class="dp-l">吐槽苹果、后悔买</text>
-<circle cx="182" cy="221.8" r="6" class="dp-neg"/><text x="191" y="226" class="dp-l">创新领导者</text>
-<circle cx="221" cy="192.6" r="6" class="dp-neg"/><text x="230" y="197" class="dp-l">华为忠实用户</text>
-<circle cx="167" cy="124.6" r="6" class="dp-neg"/><text x="160" y="110" text-anchor="middle" class="dp-l">谷歌服务被禁</text>
-<circle cx="290" cy="110" r="6" class="dp-neg"/><text x="299" y="106" class="dp-l">折叠屏耐不耐用</text>
-<circle cx="173" cy="72.7" r="6" class="dp-neg"/><text x="182" y="77" class="dp-l">抄袭三星技术</text>
-</svg></div>
-<figcaption><i class="k-pos"></i>iPhone　<i class="k-neg"></i>华为　每个点是一个话题，越往右讨论越多，越往上负面越多。话题名由工具自动生成，我译成了中文。</figcaption>
-</figure>
-<p>iPhone 讨论最多的是“买基础款还是 Pro”，只有“轻薄算不算创新”一个话题负面过半，大家是在做购物决定。华为负面过半的话题集中在争议上，比如抄袭三星技术、折叠屏耐不耐用、谷歌服务被禁。</p></div>
-<div><h4>对做内容的用处</h4><p>iPhone 的观众需要有人帮他们选；华为的观众需要先听到对争议的回应。内容方向得分开做。</p></div>
-<div><h4>没做到的</h4><p>只有一个博主的两条视频，发布时间差近一年；YouTube 在大陆打不开，大陆观众偏少；约 27% 的评论没归进任何话题。这些是待验证的方向，不是“哪款更受欢迎”的结论。</p></div>
+<figure class="dotplot scatter" aria-label="10 个话题的评论条数与负面占比"><div class="sc-scroll"><svg viewBox="0 0 560 340" role="img" aria-labelledby="topic-chart-title topic-chart-desc"><title id="topic-chart-title">10 个话题的讨论量与负面占比</title><desc id="topic-chart-desc">横轴为话题评论条数，纵轴为话题内负面评论占比。编号对应下方完整数据。</desc><line x1="50" y1="280.0" x2="530" y2="280.0" class="dp-grid"/><text x="42" y="284.0" text-anchor="end" class="dp-tick">0%</text><line x1="50" y1="220.0" x2="530" y2="220.0" class="dp-grid"/><text x="42" y="224.0" text-anchor="end" class="dp-tick">25%</text><line x1="50" y1="160.0" x2="530" y2="160.0" class="dp-mid"/><text x="42" y="164.0" text-anchor="end" class="dp-tick">50%</text><line x1="50" y1="100.0" x2="530" y2="100.0" class="dp-grid"/><text x="42" y="104.0" text-anchor="end" class="dp-tick">75%</text><line x1="50" y1="40.0" x2="530" y2="40.0" class="dp-grid"/><text x="42" y="44.0" text-anchor="end" class="dp-tick">100%</text><text x="50" y="302" text-anchor="middle" class="dp-tick">0</text><text x="200" y="302" text-anchor="middle" class="dp-tick">50</text><text x="350" y="302" text-anchor="middle" class="dp-tick">100</text><text x="500" y="302" text-anchor="middle" class="dp-tick">150</text><line x1="50" y1="40" x2="50" y2="280" class="dp-axis"/><line x1="50" y1="280" x2="530" y2="280" class="dp-axis"/><text x="50" y="20" class="dp-tick">话题内负面评论占比 ↑</text><text x="530" y="328" text-anchor="end" class="dp-tick">话题下的评论条数 →</text><text x="530" y="153" text-anchor="end" class="dp-tick">50%：负面过半</text><g><title>01 · iPhone · 基础款还是 Pro：148 条，负面 25.68%</title><circle cx="494" cy="218.368" r="5" class="dp-pos"/><text x="494" y="205.368" text-anchor="middle" class="dp-id dp-pos">01</text></g><g><title>02 · iPhone · 喜欢鲜艳配色：107 条，负面 28.97%</title><circle cx="371" cy="210.472" r="5" class="dp-pos"/><text x="371" y="197.472" text-anchor="middle" class="dp-id dp-pos">02</text></g><g><title>03 · iPhone · 对 iPhone Air 失望：66 条，负面 45.45%</title><circle cx="248" cy="170.920" r="5" class="dp-pos"/><text x="248" y="157.920" text-anchor="middle" class="dp-id dp-pos">03</text></g><g><title>04 · iPhone · 轻薄算不算创新：29 条，负面 55.17%</title><circle cx="137" cy="147.592" r="5" class="dp-pos"/><text x="118" y="137.592" text-anchor="middle" class="dp-id dp-pos">04</text></g><g><title>05 · iPhone · 吐槽苹果、后悔买：27 条，负面 48.15%</title><circle cx="131" cy="164.440" r="5" class="dp-pos"/><text x="115" y="181.440" text-anchor="middle" class="dp-id dp-pos">05</text></g><g><title>06 · 华为 · 折叠屏耐不耐用：80 条，负面 62.50%</title><circle cx="290" cy="130.000" r="5" class="dp-neg"/><text x="303" y="121.000" text-anchor="middle" class="dp-id dp-neg">06</text></g><g><title>07 · 华为 · 华为忠实用户：57 条，负面 28.07%</title><circle cx="221" cy="212.632" r="5" class="dp-neg"/><text x="221" y="199.632" text-anchor="middle" class="dp-id dp-neg">07</text></g><g><title>08 · 华为 · 创新领导者：44 条，负面 15.91%</title><circle cx="182" cy="241.816" r="5" class="dp-neg"/><text x="182" y="262.816" text-anchor="middle" class="dp-id dp-neg">08</text></g><g><title>09 · 华为 · 抄袭三星技术：41 条，负面 78.05%</title><circle cx="173" cy="92.680" r="5" class="dp-neg"/><text x="185" y="82.680" text-anchor="middle" class="dp-id dp-neg">09</text></g><g><title>10 · 华为 · 谷歌服务被禁：39 条，负面 56.41%</title><circle cx="167" cy="144.616" r="5" class="dp-neg"/><text x="185" y="142.616" text-anchor="middle" class="dp-id dp-neg">10</text></g></svg></div><figcaption><i class="k-pos"></i>iPhone　<i class="k-neg"></i>华为。越往右讨论越多，越往上负面占比越高。编号对应下方数据；话题名由工具生成，我译成中文。</figcaption></figure><ol class="topic-data" aria-label="10 个话题完整数据"><li><span class="topic-id">01</span><div><b>基础款还是 Pro</b><small>iPhone</small></div><span class="topic-values">148 条<strong>25.68%<small>负面占比</small></strong></span></li><li><span class="topic-id">02</span><div><b>喜欢鲜艳配色</b><small>iPhone</small></div><span class="topic-values">107 条<strong>28.97%<small>负面占比</small></strong></span></li><li><span class="topic-id">03</span><div><b>对 iPhone Air 失望</b><small>iPhone</small></div><span class="topic-values">66 条<strong>45.45%<small>负面占比</small></strong></span></li><li><span class="topic-id">04</span><div><b>轻薄算不算创新</b><small>iPhone</small></div><span class="topic-values">29 条<strong>55.17%<small>负面占比</small></strong></span></li><li><span class="topic-id">05</span><div><b>吐槽苹果、后悔买</b><small>iPhone</small></div><span class="topic-values">27 条<strong>48.15%<small>负面占比</small></strong></span></li><li><span class="topic-id">06</span><div><b>折叠屏耐不耐用</b><small>华为</small></div><span class="topic-values">80 条<strong>62.50%<small>负面占比</small></strong></span></li><li><span class="topic-id">07</span><div><b>华为忠实用户</b><small>华为</small></div><span class="topic-values">57 条<strong>28.07%<small>负面占比</small></strong></span></li><li><span class="topic-id">08</span><div><b>创新领导者</b><small>华为</small></div><span class="topic-values">44 条<strong>15.91%<small>负面占比</small></strong></span></li><li><span class="topic-id">09</span><div><b>抄袭三星技术</b><small>华为</small></div><span class="topic-values">41 条<strong>78.05%<small>负面占比</small></strong></span></li><li><span class="topic-id">10</span><div><b>谷歌服务被禁</b><small>华为</small></div><span class="topic-values">39 条<strong>56.41%<small>负面占比</small></strong></span></li></ol>
+<p>在这 10 个展示话题中，iPhone 的讨论量主要落在版本选择（148 条）和鲜艳配色（107 条）；“轻薄算不算创新”负面占比 55.17%，但只有 29 条。华为的“折叠屏耐不耐用”有 80 条、负面占比 62.50%；“抄袭三星技术”负面占比最高，为 78.05%（41 条）。</p></div>
+<div><h4>对做内容的用处</h4><p>我会分别尝试版本比较、配色选择，以及折叠屏耐用性和技术争议解释，再用后续内容验证。这是从样本提出的选题方向。</p></div>
+<div><h4>没做到的</h4><p>样本只有同一博主的两条视频，对大陆观众覆盖有限；发布时间相差近一年，观众构成和讨论背景不可直接对齐；情绪分类衡量的是评论文本，不能直接当作对品牌的喜好。约 27% 的评论未归入话题，图中仅展示核实过的 10 个话题。整体情绪比例不能据此判断哪个品牌更受欢迎。</p></div>
 </div>
 </div></section>
 
 <section class="v3 v3case" id="interview"><div class="v3-wrap">
 <h2 class="v3-h">用户访谈<small>莫纳什大学课程项目</small></h2>
 <h3 class="case-t">三个留学生，怎么对付推荐算法</h3>
-<p class="case-lead">三位在澳洲读书的中国留学生，非媒体专业。我想知道：普通用户怎么理解推荐算法，刷到不想要的内容时怎么做。</p>
-<div class="case-steps">
-<div><h4>我怎么问</h4><p>每人 30–40 分钟，录像，签知情同意书。后半段请对方对着镜头刷推荐页，边刷边讲。我最喜欢的问题是：<b>“如果一个陌生人只看你的推荐页，会觉得你是个什么样的人？”</b></p></div>
-<div><h4>第一位：主动重置</h4><blockquote>“陌生人看我的推荐页，大概会觉得我是个购物狂。”</blockquote><p>推荐几乎全是购物。她刻意去搜英语、Python、健身，想用搜索把推荐“重置”回来。</p></div>
-<div><h4>第二位：不安但继续</h4><blockquote>“下午刚和朋友聊完一部动画，打开抖音就刷到了，我觉得手机在监听我。”</blockquote><p>他从惊讶变成不安，但大部分时候不会想算法，刷抖音就是为了放松，照常刷。</p></div>
-<div><h4>第三位：有意不干预</h4><blockquote>“看我 B 站推荐的人，大概会觉得我是个停留在上个世纪的无聊中年人。”</blockquote><p>他知道推荐页只呈现了自己的一部分，但不打算改：内容对他有用，B 站只是放松的地方。</p></div>
-<div><h4>我的结论</h4><p>会不会去“调教”算法，不只看有没有意识到，更看推过来的内容还有没有用。</p></div>
-<div><h4>局限</h4><p>只有三个人，结论只是假设。引语是我从英文转述的，不写真名。</p></div>
+<p class="case-lead">我访谈了三位在澳中国留学生，想了解他们如何理解推荐算法，遇到不想要的内容时会怎么做。</p>
+<p class="interview-method">半结构式访谈 · 每人约 30–40 分钟 · 结合浏览推荐页时的口述<br>涉及小红书、抖音和 B 站；以下用 P01–P03 匿名转述。</p>
+<div class="interview-matrix" role="table" aria-label="三位匿名参与者的情况、行动与研究观察">
+<div class="im-head" role="row"><span role="columnheader">对照</span><b role="columnheader">P01<small>主动重置</small></b><b role="columnheader">P02<small>不安但继续</small></b><b role="columnheader">P03<small>有意不干预</small></b></div>
+<div class="im-row" role="row"><span role="rowheader">遇到什么</span><p role="cell">推荐几乎全是购物内容。</p><p role="cell">感觉推荐可能与线下交流有关，产生不安。</p><p role="cell">知道推荐页不能完整代表自己。</p></div>
+<div class="im-row" role="row"><span role="rowheader">采取的行动</span><p role="cell">刻意搜索英语学习、编程内容，试图调整推荐。</p><p role="cell">继续使用，把平台当作放松空间。</p><p role="cell">选择不主动调整推荐。</p></div>
+<div class="im-row im-finding" role="row"><span role="rowheader">我看到的差异</span><p role="cell">通过主动搜索，尝试改变内容方向。</p><p role="cell">感到不安，没有因此停止使用。</p><p role="cell">意识到推荐有限，仍选择不干预。</p></div>
 </div>
+<p class="interview-takeaway"><b>意识到算法，不等于会干预它。</b><br>这三次访谈让我开始追问：推荐内容是否仍然有用、使用平台是否能放松，会怎样影响用户的选择？</p>
+<p class="case-note">仅 3 人的小样本，用于提出后续研究问题，不代表普遍用户规律。以上为转述，非逐字引语；本次改版依据已确认的现有内容，尚未取得原始访谈材料复核。</p>
 </div></section>
 
 <section class="v3 v3case" id="creator"><div class="v3-wrap">
@@ -805,24 +821,13 @@ section.v3{background:transparent!important;margin:0!important}
 <p>我对照公开报道整理了外界的质疑：经济压力下晒奢华合不合适，团队打造的形象会不会显得不真实。只有三条视频，没有互动数据，是定性观察。</p>
 </div></section>
 
-<section class="v3 v3case" id="workflow"><div class="v3-wrap">
-<h2 class="v3-h">个人实践<small>内容复盘方法</small></h2>
-<h3 class="case-t">一条视频数据变差了，先查哪一环</h3>
-<p class="case-lead">“数据变差了”没法直接查。我把复盘拆成三层：<b>刷到、点开、关注</b>，先找是哪层在漏。</p>
-<ol class="funnel-text">
-<li><b>刷到的人少了</b>：曝光降 10% 以上，点开率、关注率没变。先看发布数量和时间、流量来源哪块掉了，别急着说“被限流”。</li>
-<li><b>点开的少了</b>：点开率降 5 个百分点以上。查标题、封面、开头几秒和内容对不对得上；一次只改一个变量。</li>
-<li><b>关注的少了</b>：关注率降 0.2 个百分点以上。看定位清不清楚、有没有系列感、结尾有没有关注引导。</li>
-</ol>
-</div></section>
+
 </main><div class="walker" aria-hidden="true"><div class="walker-fill" id="walkFill"></div><div class="walker-me" id="walkMe"></div></div><footer class="v3 v3-foot" id="contact"><div class="v3-wrap"><h2 class="v3-h">联系</h2>
 <p class="foot-lead">看到这里，谢谢你。想聊聊的话，发邮件或者加微信都可以。</p>
 <ul class="foot-ways"><li><span>邮箱</span><a href="mailto:sharonyuwork@163.com">sharonyuwork@163.com</a><button class="v3-copy" type="button" data-copy="sharonyuwork@163.com">复制</button></li>
 <li><span>微信</span><b>Obliviate1111</b><button class="v3-copy" type="button" data-copy="Obliviate1111">复制</button></li></ul>
 <p class="foot-small">余欣然 · 莫纳什大学传播与媒体研究硕士（2026.12 毕业）· 页面更新于 2026 年 11 月</p></div></footer><script>
 'use strict';
-const steps=[['发现问题','把“数据变差了”改写成可回答的问题：变化发生在曝光、观看还是关注转化？先确定比较对象、时间范围与需要的字段。'],['人类判断','先检查背景：周期是否可比、发布数量是否变化、是否混合了不同内容形式。区分已知事实与推测，再决定哪些问题适合交给 AI 辅助。'],['规则提炼','定义输入字段、计算公式、异常阈值与输出格式。约定缺失数据时不强行归因；输出必须包含指标依据、待验证假设和下一步检查。'],['AI 执行','在完整工作流中，可让 AI 按规则辅助整理与起草诊断，并保留输入和依据。下面的离线原型用 JavaScript 执行已明确的判断规则，展示结构化输出，不接入模型。'],['质量控制','人工复算指标、回看原始内容、检查模型标签与文本解释是否一致。把不确定的原因保留为假设；验证后再修改规则，而不是把生成的结论直接当作事实。']];
-document.querySelectorAll('.step').forEach((b,i)=>b.addEventListener('click',()=>{document.querySelectorAll('.step').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');document.getElementById('step-title').textContent=steps[i][0];document.getElementById('step-text').textContent=steps[i][1];}));
 document.getElementById('print')?.addEventListener('click',()=>window.print());
 if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');observer.unobserve(e.target);}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));}
 
@@ -862,7 +867,7 @@ const T=[],chips=[];let done=false;const at=(ms,fn)=>T.push(setTimeout(fn,ms));
 const N=()=>[...document.querySelectorAll('#scene .sc-node')];
 const W=innerWidth,H=innerHeight,sm=W<640,m=sm?.3:.36,STP={tl:[-m,-.3],tr:[m,-.27],ml:[-m*1.05,.02],mr:[m*1.05,.05],b:[0,.34]},OX=sm?92:150,OY=sm?92:96,SGP={tl:[-1,-1],tr:[1,-1],ml:[-1.15,0],mr:[1.15,0],b:[0,1]};
 const P=(x,y,k)=>'translate('+x+'px,'+y+'px) translate(-50%,-50%) scale('+k+')';
-at(200,()=>{const r=box.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;N().forEach((nd,i)=>{const ST=STP[nd.dataset.pos]||[0,.3],SG=SGP[nd.dataset.pos]||[0,1];const el=document.createElement('span');el.className='in-chip '+(i%2?'neg':'pos');el.textContent=nd.dataset.short;ov.append(el);chips.push(el);
+at(200,()=>{const r=box.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;N().forEach((nd,i)=>{const ST=STP[nd.dataset.pos]||[0,.3],SG=SGP[nd.dataset.pos]||[0,1];const el=document.createElement('span');el.className='in-chip';el.dataset.track=['momo','write','research'][i];el.textContent=nd.dataset.short;ov.append(el);chips.push(el);
 const sx=W/2+ST[0]*W,sy=H/2+ST[1]*H,ox=cx+SG[0]*OX,oy=cy+(SG[1]<0?-150:SG[1]*(OY+10));el._x=ox;el._y=oy;
 const a=el.animate([{transform:P(sx,sy+8,.9),opacity:0},{transform:P(sx,sy,1),opacity:1,offset:.3},{transform:P(ox,oy,1),opacity:1}],{duration:950,delay:i*160,easing:'cubic-bezier(.55,0,.3,1)',fill:'both'});
 a.onfinish=()=>{el.style.transform=P(ox,oy,1);a.cancel();};});});
@@ -895,7 +900,7 @@ tb.forEach((b,i)=>b.addEventListener('click',()=>task(i)));task(0);})();
 function pick(b){const on=b.getAttribute('aria-pressed')!=='true';bs.forEach(x=>x.setAttribute('aria-pressed',x===b&&on));cells.forEach(c=>c.classList.toggle('hl',on&&c.dataset.col===b.dataset.col));}
 bs.forEach(b=>{b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>pick(b));});});})();
 
-(function(){const C=[{"t": "评论数据研究", "y": "2026 · 个人研究", "task": "比较 MKBHD 两条新机测评视频下的 4,433 条评论，大家分别在讨论什么。", "how": ["YouTube Data Tools 采集评论与回复", "Communalytic · DistilBERT 情感分类", "主题聚类", "Excel 交叉统计：话题 × 情感"], "fix": "主题数量会随参数变化，我根据初始结果调整参数，再确定主题。", "out": "话题与情感的对照结论，以及两组待验证的选题方向。", "gap": "约 27% 的评论未归入任何主题；两条视频发布时间不同；大陆观众在样本中占比偏低。", "lab": true}, {"t": "内容复盘诊断原型", "y": "个人实践 · AI 协作", "task": "把“数据变差了”改写成可以回答的问题：变化发生在曝光、观看还是关注转化？", "how": ["拆分指标：曝光、观看率、关注转化率", "定义检查规则与阈值", "AI 辅助实现可交互原型，本地运行"], "fix": "人工复算指标、回看原始内容；不确定的原因保留为假设，验证后再改规则。", "out": "一个可以选择场景、运行诊断的网页原型。", "gap": "使用模拟数据；阈值仅作演示，不是行业标准；不能据此判断因果。"}, {"t": "用户访谈研究", "y": "硕士课程 · 定性研究", "task": "了解在澳中国留学生如何看待、应对平台推荐。", "how": ["3 位非媒体专业参与者", "半结构式访谈", "边刷边讲的屏幕演示"], "fix": "", "out": "是否干预推荐，不只取决于是否意识到算法，还取决于内容是否仍然有用。", "gap": "只有 3 位参与者，用于形成后续验证的假设，不能推广为所有用户的偏好。"}];const bs=[...document.querySelectorAll('.arc-case')],card=document.getElementById('arcCard'),open=document.getElementById('arcOpen'),lab=document.getElementById('arcLab');if(!bs.length)return;
+(function(){const C=[{"t": "评论数据研究", "y": "2026 · 个人研究", "task": "比较 MKBHD 两条新机测评视频下的 4,433 条评论，大家分别在讨论什么。", "how": ["YouTube Data Tools 采集评论与回复", "Communalytic · DistilBERT 情感分类", "主题聚类", "Excel 交叉统计：话题 × 情感"], "fix": "主题数量会随参数变化，我根据初始结果调整参数，再确定主题。", "out": "话题与情感的对照结论，以及两组待验证的选题方向。", "gap": "约 27% 的评论未归入任何主题；两条视频发布时间不同；大陆观众在样本中占比偏低。", "lab": true}, {"t": "用户访谈研究", "y": "硕士课程 · 定性研究", "task": "了解在澳中国留学生如何看待、应对平台推荐。", "how": ["3 位非媒体专业参与者", "半结构式访谈", "边刷边讲的屏幕演示"], "fix": "", "out": "是否干预推荐，不只取决于是否意识到算法，还取决于内容是否仍然有用。", "gap": "只有 3 位参与者，用于形成后续验证的假设，不能推广为所有用户的偏好。"}];const bs=[...document.querySelectorAll('.arc-case')],card=document.getElementById('arcCard'),open=document.getElementById('arcOpen'),lab=document.getElementById('arcLab');if(!bs.length)return;
 function show(i){bs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));const c=C[i];['task','fix','out','gap'].forEach(f=>card.querySelector('[data-f='+f+']').textContent=c[f]);card.querySelector('[data-r=fix]').hidden=!c.fix;
 const ol=card.querySelector('[data-f=how]');ol.replaceChildren(...c.how.map((h,j)=>{const li=document.createElement('li'),b=document.createElement('b');b.textContent=j+1;li.append(b,h);return li;}));open.hidden=!c.lab;if(!c.lab){lab.hidden=true;open.setAttribute('aria-expanded','false');open.textContent='打开评论分析台';}}
 bs.forEach((b,i)=>b.addEventListener('click',()=>show(i)));open.addEventListener('click',()=>{const o=lab.hidden;lab.hidden=!o;open.setAttribute('aria-expanded',o);open.textContent=o?'收起分析台':'打开评论分析台';});show(0);})();
@@ -979,20 +984,5 @@ let rt;const relayout=()=>{clearTimeout(rt);rt=setTimeout(()=>{if(!started)retur
 if('IntersectionObserver' in window){new IntersectionObserver(es=>{visible=es[0].isIntersecting;if(visible){start();kick();}},{threshold:.35}).observe(stage);}else start();
 document.addEventListener('visibilitychange',()=>{visible=!document.hidden;if(visible)kick();});})();
 
-(function(){const fn=document.getElementById('fn');if(!fn)return;const btn=[...fn.querySelectorAll('.fn-pick button')],rows=[...fn.querySelectorAll('.fn-row')],card=document.getElementById('fnCard'),cp=[...card.querySelectorAll('p')];
-/* 模拟数据：[曝光, 观看, 新增关注]，上期 vs 本期 */
-const S={reach:{prev:[100000,50000,400],now:[70000,35000,280]},entry:{prev:[100000,50000,400],now:[100000,40000,320]},steady:{prev:[100000,50000,400],now:[110000,55000,440]}};
-const f=n=>n.toLocaleString('zh-CN'),pc=(n,d)=>(n*100).toFixed(d)+'%',pt=n=>(n>0?'+':'')+(n*100).toFixed(2).replace(/\.?0+$/,'')+' 个百分点';
-function render(k){const d=S[k],P=d.prev,N=d.now,ex=N[0]/P[0]-1,vr=[P[1]/P[0],N[1]/N[0]],fr=[P[2]/P[1],N[2]/N[1]];
-const bad=[ex<=-.1,vr[1]-vr[0]<=-.05,fr[1]-fr[0]<=-.002],ratio=[N[0]/P[0],vr[1]/vr[0],fr[1]/fr[0]];
-const inTxt=[f(N[0])+' 次曝光',f(N[1])+' 次观看',f(N[2])+' 个新关注'];
-const side=['曝光 '+(Math.abs(ex)<.005?'持平':(ex>0?'+':'')+(ex*100).toFixed(0)+'%'),'点开率 '+pc(vr[1],0),'关注率 '+pc(fr[1],2)],prv=['上期 '+f(P[0])+' 次','上期 '+pc(vr[0],0),'上期 '+pc(fr[0],2)];
-rows.forEach((r,i)=>{r.classList.toggle('bad',bad[i]);r.querySelector('.fn-fill').style.transform='scaleX('+Math.min(1,Math.max(.35,ratio[i]))+')';r.querySelector('.fn-in em').textContent=inTxt[i];r.querySelector('.fn-side b').textContent=side[i];r.querySelector('.fn-prev').textContent=prv[i];});
-let c;if(bad[0])c=['“刷到”这一层：曝光比上期少了 '+Math.abs(ex*100).toFixed(0)+'%，但点开率和关注率都没变。问题出在推给多少人，不在内容本身。','发布数量、发布时间有没有变；流量来源里是哪一块掉了。','在发布量相同、内容类型相近的条件下再比一次曝光，再决定要不要调整发布节奏。先不急着下“被限流”的结论。'];
-else if(bad[1])c=['“点开”这一层：刷到的人没少，点开率却从 '+pc(vr[0],0)+' 降到 '+pc(vr[1],0)+'。用户看到了，但没被吸引进来。','标题、封面和开头几秒，和视频内容本身是不是对得上。','挑主题相近的视频，一次只改一个变量（比如只换封面），看点开率会不会回来。'];
-else if(bad[2])c=['“关注”这一层：点开的人没少，关注率下降了。','账号定位是否清楚、内容有没有系列感、结尾有没有关注引导。','连续几条内容保持同一系列，观察关注率变化。'];
-else c=['三层都在正常范围内，没有哪一层在漏。','总数稳定，可能掩盖了单条视频的起伏：按内容类型、新老用户拆开看。','继续用同一口径观察，有变化再回来对照。'];
-cp.forEach((p,i)=>p.textContent=c[i]);card.classList.remove('swap');void card.offsetWidth;card.classList.add('swap');
-btn.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)));}
-btn.forEach(b=>b.addEventListener('click',()=>render(b.dataset.k)));render('entry');})();
+
 </script><script>document.querySelectorAll('.v3-copy').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='已复制'},()=>{b.textContent='请手动复制'});setTimeout(()=>{b.textContent='复制'},1800);}));</script></body></html>
